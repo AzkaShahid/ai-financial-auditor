@@ -1,0 +1,54 @@
+{
+    "file_name": "digital_invoice.pdf",
+    "file_hash": "d55142fafceeddc4fc9d3595677ba85b305f8738b88cc604d93bde0db05be54c",
+    "document_type": "DIGITAL",
+    "page_count": 1,
+    "llm_model": "qwen2.5:3b",
+    "invoice_count": 1,
+    "document_status": "PASSED",
+    "document_warnings": [],
+    "processing_time_seconds": 44.639,
+    "invoices": [
+        {
+            "invoice_id": "INV-001",
+            "vendor": "TechNova Solutions",
+            "currency": "USD",
+            "source_pages": [
+                1
+            ],
+            "invoice_data": {
+                "invoice_id": "INV-001",
+                "vendor": "TechNova Solutions",
+                "invoice_date": "2026-11-20",
+                "currency": "USD",
+                "items": [
+                    {
+                        "description": "Laptop",
+                        "quantity": "5",
+                        "unit_price": "800",
+                        "amount": "4000"
+                    },
+                    {
+                        "description": "Monitor",
+                        "quantity": "10",
+                        "unit_price": "200",
+                        "amount": "2000"
+                    }
+                ],
+                "subtotal": "6000",
+                "discount": "0",
+                "tax_rate": "10",
+                "tax_amount": "600",
+                "total": "6600",
+                "source_pages": [
+                    1
+                ]
+            },
+            "extraction_warnings": [],
+            "findings": [],
+            "risk_level": "Low",
+            "financial_validation_performed": true,
+            "status": "PASSED"
+        }
+    ]
+}

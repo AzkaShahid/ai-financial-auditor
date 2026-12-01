@@ -1,0 +1,103 @@
+[
+    {
+        "invoice_id": "INV-001",
+        "vendor": "TechNova Solutions",
+        "currency": "USD",
+        "purchase_order": "PO-1001",
+        "source_pages": [
+            1
+        ],
+        "invoice_data": {
+            "invoice_id": "INV-001",
+            "vendor": "TechNova Solutions",
+            "invoice_date": "2026-11-20",
+            "currency": "USD",
+            "items": [
+                {
+                    "description": "Laptop",
+                    "quantity": "5",
+                    "unit_price": "800",
+                    "amount": "4000"
+                },
+                {
+                    "description": "Monitor",
+                    "quantity": "10",
+                    "unit_price": "200",
+                    "amount": "2000"
+                }
+            ],
+            "subtotal": "6000",
+            "discount": "0",
+            "tax_rate": "10",
+            "tax_amount": "600",
+            "total": "6600",
+            "source_pages": [
+                1
+            ]
+        },
+        "extraction_warnings": [],
+        "is_duplicate": true,
+        "findings": [
+            {
+                "type": "DUPLICATE_INVOICE",
+                "severity": "High",
+                "description": "Invoice INV-001 already exists for this vendor."
+            }
+        ],
+        "risk_level": "High",
+        "status": "REVIEW_REQUIRED"
+    },
+    {
+        "invoice_id": "INV-002",
+        "vendor": "Digital Systems Ltd",
+        "currency": "USD",
+        "purchase_order": "PO-1002",
+        "source_pages": [
+            2
+        ],
+        "invoice_data": {
+            "invoice_id": "INV-002",
+            "vendor": "Digital Systems Ltd",
+            "invoice_date": "2026-11-21",
+            "currency": "USD",
+            "items": [
+                {
+                    "description": "Software License",
+                    "quantity": "10",
+                    "unit_price": "150",
+                    "amount": "1500"
+                }
+            ],
+            "subtotal": "1500",
+            "discount": "0",
+            "tax_rate": "10",
+            "tax_amount": "150",
+            "total": "2000",
+            "source_pages": [
+                2
+            ]
+        },
+        "extraction_warnings": [],
+        "is_duplicate": false,
+        "findings": [
+            {
+                "type": "TOTAL_MISMATCH",
+                "severity": "High",
+                "description": "Invoice total is incorrect",
+                "expected": "1650.00",
+                "actual": "2000.00",
+                "difference": "350.00"
+            },
+            {
+                "type": "RECEIVED_QUANTITY_EXCEEDED",
+                "severity": "High",
+                "description": "Billed quantity exceeds received quantity for Software License.",
+                "expected": "8.0000",
+                "actual": "10",
+                "difference": "2.0000"
+            }
+        ],
+        "risk_level": "High",
+        "status": "REVIEW_REQUIRED"
+    }
+]

@@ -1,0 +1,57 @@
+{
+    "file_name": "scanned_invoice.pdf",
+    "file_hash": "da5e20e719ab6929fe455076fae82b6ab361aaf38680514c6d00f8c8dafd18af",
+    "document_type": "SCANNED",
+    "page_count": 1,
+    "llm_model": "qwen2.5:3b",
+    "invoice_count": 1,
+    "document_status": "REVIEW_REQUIRED",
+    "document_warnings": [],
+    "processing_time_seconds": 29.74,
+    "invoices": [
+        {
+            "invoice_id": "INV-002",
+            "vendor": "Digital Systems Ltd",
+            "currency": "USD",
+            "source_pages": [
+                1
+            ],
+            "invoice_data": {
+                "invoice_id": "INV-002",
+                "vendor": "Digital Systems Ltd",
+                "invoice_date": "2026-11-21",
+                "currency": "USD",
+                "items": [
+                    {
+                        "description": "Software License",
+                        "quantity": "10",
+                        "unit_price": "150",
+                        "amount": "1500"
+                    }
+                ],
+                "subtotal": "1500",
+                "discount": "0",
+                "tax_rate": "10",
+                "tax_amount": "150",
+                "total": "2000",
+                "source_pages": [
+                    1
+                ]
+            },
+            "extraction_warnings": [],
+            "findings": [
+                {
+                    "type": "TOTAL_MISMATCH",
+                    "severity": "High",
+                    "description": "Invoice total is incorrect",
+                    "expected": "1650.00",
+                    "actual": "2000.00",
+                    "difference": "350.00"
+                }
+            ],
+            "risk_level": "High",
+            "financial_validation_performed": true,
+            "status": "REVIEW REQUIRED"
+        }
+    ]
+}

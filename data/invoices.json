@@ -1,0 +1,84 @@
+
+[
+    {
+        "invoice_id": "INV-001",
+        "vendor": "TechNova Solutions",
+        "invoice_date": "2026-11-20",
+        "currency": "USD",
+        "items": [
+            {
+                "description": "Laptop",
+                "quantity": 5,
+                "unit_price": 800,
+                "amount": 4000
+            },
+            {
+                "description": "Monitor",
+                "quantity": 10,
+                "unit_price": 200,
+                "amount": 2000
+            }
+        ],
+        "subtotal": 6000,
+        "tax_rate": 10,
+        "tax_amount": 600,
+        "discount": 0,
+        "total": 6600
+    },
+    {
+        "invoice_id": "INV-002",
+        "vendor": "Digital Systems Ltd",
+        "invoice_date": "2026-11-21",
+        "currency": "USD",
+        "items": [
+            {
+                "description": "Software License",
+                "quantity": 10,
+                "unit_price": 150,
+                "amount": 1500
+            }
+        ],
+        "subtotal": 1500,
+        "tax_rate": 10,
+        "tax_amount": 150,
+        "discount": 0,
+        "total": 2000
+    },
+    {
+        "invoice_id": "INV-003",
+        "vendor": "Global Office Supplies",
+        "invoice_date": "2026-11-22",
+        "currency": "USD",
+        "items": [
+            {
+                "description": "Office Chair",
+                "quantity": 4,
+                "unit_price": 100,
+                "amount": 500
+            }
+        ],
+        "subtotal": 500,
+        "tax_rate": 10,
+        "tax_amount": 50,
+        "discount": 0,
+        "total": 550
+    },{
+    "invoice_id": "INV-004",
+    "vendor": "Apex Technology",
+    "invoice_date": "2026-11-23",
+    "currency": "USD",
+    "items": [
+        {
+            "description": "Server",
+            "quantity": 3,
+            "unit_price": 1200,
+            "amount": 3600
+        }
+    ],
+    "subtotal": 3600,
+    "discount": 200,
+    "tax_rate": 15,
+    "tax_amount": 540,
+    "total": 3940
+}
+]

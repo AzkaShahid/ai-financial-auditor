@@ -1,0 +1,11 @@
+[VEND-001]
+Payments may only be made to registered and active vendors.
+
+[VEND-002]
+Possible vendor matches identified through fuzzy name matching must be confirmed by an authorized employee.
+
+[VEND-003]
+Invoices from unknown or inactive vendors must be investigated before payment.
+
+[VEND-004]
+Changes to vendor bank account details require independent verification before payment. Missing bank information does not prove that a bank account change occurred.

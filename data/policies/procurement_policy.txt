@@ -1,0 +1,14 @@
+[PROC-001]
+All purchase-order-based invoices must reference a confirmed purchase order belonging to the same vendor and currency.
+
+[PROC-002]
+The invoice quantity must not exceed the quantity ordered or the quantity received. Any excess quantity requires investigation before payment.
+
+[PROC-003]
+Invoice unit prices must match the agreed purchase order unit prices. Unauthorized price differences require procurement review.
+
+[PROC-004]
+Invoices with a total amount exceeding 10000 USD require additional finance management approval before payment. If approval evidence is unavailable, approval must be confirmed.
+
+[PROC-005]
+An invoice with missing purchase order information must be reviewed by the procurement department before payment.

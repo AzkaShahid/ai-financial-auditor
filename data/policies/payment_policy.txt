@@ -1,0 +1,14 @@
+[PAY-001]
+Duplicate invoices must be investigated before payment. Previously paid invoices must not be paid again.
+
+[PAY-002]
+Invoices containing incorrect subtotals, tax calculations or grand totals must be corrected or formally resolved before payment.
+
+[PAY-003]
+Invoices with unusual financial patterns identified by the anomaly detection system require additional finance review. An anomaly does not establish fraud.
+
+[PAY-004]
+Invoices with incomplete or unverified extracted financial information require human verification against the original document.
+
+[PAY-005]
+Financial audit findings must be recorded and retained for traceability. Passing an automated audit does not independently authorize payment.
