@@ -1,97 +1,92 @@
-# LedgerGuard AI
+# LedgerGuard AI — Intelligent Financial Document Auditor
 
-### Intelligent Financial Document Auditing & Compliance Platform
+An enterprise-oriented AI-powered financial auditing platform that automates invoice processing, financial validation, anomaly detection, procurement compliance, and risk assessment.
 
-LedgerGuard AI is a hybrid AI-powered financial auditing platform designed to assist accounts payable teams in identifying invoice discrepancies, duplicate submissions, procurement violations and unusual financial patterns before payment.
+LedgerGuard AI combines **Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Machine Learning, OCR, deterministic financial reasoning, and workflow automation** to help finance teams identify potential financial discrepancies before payment.
 
-## Business Problem
+## Key Features
 
-Manual invoice verification is time-consuming and vulnerable to human error. Organizations must reconcile financial calculations, vendor records, purchase orders, goods receipts and internal policies before processing payments.
-
-LedgerGuard AI combines document intelligence, deterministic financial validation, machine learning and human review in a unified auditing workflow.
-
-## Core Features
-
-- Digital and scanned PDF invoice processing using OCR.
-- Local LLM-powered structured information extraction.
-- Source-based extraction verification.
-- Deterministic financial calculation validation.
-- Vendor verification and duplicate invoice detection.
-- Three-way matching between invoices, purchase orders and goods receipts.
-- Isolation Forest anomaly detection.
-- Semantic policy retrieval with rule-based compliance decisions.
-- Explainable financial risk scoring from 0 to 100.
-- Financial exposure calculation with duplicate exclusion.
-- Human review, escalation and persistent review history.
-- AI-generated advisory audit narratives.
-- Interactive financial analytics dashboard.
-
-## Architecture
-
-React Dashboard → FastAPI → Document Processing → Structured LLM Extraction → Financial Validation → PostgreSQL Reconciliation → Machine Learning and Policy Intelligence → Explainable Risk Assessment → Human Review
+- **Intelligent Document Processing:** Digital and scanned PDF processing, OCR, image preprocessing, and document classification.
+- **LLM-Powered Extraction:** Structured financial data extraction using local LLMs, prompt engineering, Pydantic schemas, and source verification.
+- **Financial Validation:** Automated verification of line items, subtotals, taxes, discounts, and invoice totals.
+- **Three-Way Matching:** Reconciliation of invoices, purchase orders, and goods receipts.
+- **Duplicate Detection:** Document hashing, fuzzy matching, vendor verification, and duplicate-aware financial exposure calculation.
+- **Machine Learning:** Isolation Forest anomaly detection, feature engineering, and vendor-specific financial profiling.
+- **RAG & Compliance:** Semantic search, vector embeddings, policy retrieval, and hybrid rule-based compliance assessment.
+- **Explainable AI:** Risk scoring, transparent risk factors, and AI-generated audit narratives.
+- **Human-in-the-Loop:** Review management, escalation, decision tracking, and persistent audit history.
+- **Workflow Automation:** Webhook-based integration with n8n for high-risk invoice alerts.
+- **Interactive Dashboard:** Financial analytics, risk visualization, document uploads, and audit management.
 
 ## Technology Stack
 
-**Frontend:** React, Vite, Tailwind CSS, Recharts, Axios, React Router.
+| Domain | Technologies |
+|---|---|
+| Programming | Python, JavaScript, HTML, CSS, SQL |
+| Generative AI | Ollama, Qwen2.5:3b, Structured LLM Outputs |
+| RAG & NLP | Sentence Transformers, MiniLM, Vector Embeddings, Cosine Similarity |
+| Machine Learning | Scikit-learn, Isolation Forest, Pandas, NumPy, Joblib |
+| Document Intelligence | Tesseract OCR, PyMuPDF, OpenCV, Pillow |
+| Backend | FastAPI, REST APIs, Pydantic, Uvicorn, HTTPX |
+| Database | PostgreSQL, SQLAlchemy ORM, Psycopg |
+| Frontend | React.js, Vite, Tailwind CSS, Recharts, Axios, React Router |
+| Automation | n8n, Webhooks, Event-Driven Integration |
+| Reporting | ReportLab, PDF Generation |
+| Deployment | Docker, Docker Compose, Nginx |
+| Testing & Version Control | Pytest, ESLint, Git |
 
-**Backend:** Python, FastAPI, Pydantic, SQLAlchemy, PostgreSQL.
+## System Architecture
 
-**Document Intelligence:** PyMuPDF, Tesseract OCR, OpenCV.
-
-**Artificial Intelligence:** Ollama, Qwen2.5:3b, Sentence Transformers, MiniLM, Isolation Forest.
-
-**Engineering:** pytest, Git, REST APIs.
-
-## Engineering Approach
-
-LedgerGuard AI uses deterministic services for financial calculations and compliance decisions rather than relying exclusively on generative AI.
-
-Machine learning identifies unusual patterns, semantic retrieval provides relevant policy context, and local language models assist with document extraction and audit explanations.
-
-Final review decisions remain under human control.
-
-## Verified Development Results
-
-- 106 passing automated backend tests at the Day 7 milestone.
-- Six functional frontend screens.
-- Nine PostgreSQL database tables.
-- Successful production frontend build.
-- Successful ESLint verification.
-- Verified human review escalation and dashboard state updates.
-- Demonstrated duplicate-aware arithmetic exposure calculation.
-
-## AI Evaluation
-
-The project includes synthetic evaluation scenarios for structured invoice extraction, policy retrieval and anomaly detection.
-
-Evaluation metrics include field-level extraction accuracy, exact invoice accuracy, retrieval hit rate, mean reciprocal rank, precision, recall and F1 score.
-
-Final measured results will be added after evaluation.
-
-## Local Development
-
-Create and activate a Python virtual environment, install the backend requirements, configure PostgreSQL and Ollama, and seed the development database.
-
-Start the backend:
-
-```bash
-python -m uvicorn api.app:app --reload --port 8000
+```text
+PDF Invoice
+    ↓
+Document Processing & OCR
+    ↓
+LLM Structured Extraction
+    ↓
+Source Verification & Financial Validation
+    ↓
+Vendor Verification & Three-Way Matching
+    ↓
+ML Anomaly Detection + RAG Policy Retrieval
+    ↓
+Explainable Risk Assessment
+    ↓
+Human Review & Workflow Automation
+    ↓
+Financial Dashboard & Audit Reports
 ```
 
-Start the frontend:
+## AI Engineering & Technical Skills
 
-```bash
-cd frontend
-npm install
-npm run dev
-```
+- Hybrid AI system architecture
+- Retrieval-Augmented Generation (RAG)
+- Prompt engineering and hallucination mitigation
+- Structured LLM outputs and schema validation
+- Semantic search and embedding-based retrieval
+- Unsupervised machine learning
+- Feature engineering and model evaluation
+- Intelligent document processing
+- Explainable AI (XAI)
+- Human-in-the-loop AI workflows
+- REST API development and integration
+- Relational database design and transaction management
+- Automated testing and containerization
 
-## Limitations
+## Evaluation & Quality Assurance
 
-LedgerGuard AI is a portfolio-oriented prototype evaluated using synthetic financial documents and historical data.
+- Automated backend unit and integration testing
+- LLM field-level and exact-match extraction evaluation
+- RAG evaluation using Hit@K and Mean Reciprocal Rank (MRR)
+- ML evaluation using precision, recall, F1-score, and confusion matrices
+- Frontend production build and static code analysis
 
-It does not authorize payments, establish fraud, or replace professional financial auditing. Production deployment would require additional authentication, authorization, representative datasets, security testing and operational controls.
+## Business Value
 
-## Author
+LedgerGuard AI demonstrates how hybrid AI systems can reduce manual auditing effort, identify potential overpayments, improve procurement compliance, and support transparent financial decision-making.
 
-Developed as an AI engineering portfolio project demonstrating hybrid AI architecture, document intelligence, machine learning, financial reasoning and full-stack software engineering.
+The platform prioritizes deterministic accuracy, explainability, data privacy, and human oversight over unrestricted AI decision-making.
+
+## Project Status
+
+Enterprise-oriented AI engineering portfolio prototype developed and evaluated using synthetic financial data. Designed for local AI inference and human-supervised financial auditing.
